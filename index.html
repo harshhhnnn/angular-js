@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html ng-app="myApp">
+<head>
+    <title>myApp</title>
+    <script src="/node_modules/angular/angular.js"></script>
+    <script src="js/app.js"></script> 
+</head>
+<body>
+    <div ng-controller="MainController">
+    <h1>{{studentname}}</h1>
+    <h2>{{studentage}}</h2>
+    <h3>{{college}}</h3>
+        <div ng-controller="SecondController">
+        <h1>{{studentname}}</h1>
+        <h2>{{studentage}}</h2>
+        <h3>{{college}}</h3>
+        </div>
+    </div>
+        
+
+</body>
